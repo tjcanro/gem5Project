@@ -56,4 +56,15 @@ config RUBY_PROTOCOL_Garnet_standalone
     bool "Garnet standalone"
     default n
 
+config PROTOCOL
+    default "MyMSI" if RUBY_PROTOCOL_MyMSI
+
+choice
+    prompt "Ruby protocol"
+    default RUBY_PROTOCOL_MyMSI
+
+config RUBY_PROTOCOL_MyMSI
+    bool "MyMSI"
+endchoice
+
 rsource "chi/Kconfig"

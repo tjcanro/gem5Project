@@ -111,7 +111,7 @@ class MyCacheSystem(RubySystem):
             self.sequencers[i].connectCpuPorts(cpu)
 
 
-class L1Cache(MSI_L1Cache_Controller):
+class L1Cache(MyMSI_L1Cache_Controller):
 
     _version = 0
 
@@ -177,7 +177,7 @@ class L1Cache(MSI_L1Cache_Controller):
         self.responseFromDirOrSibling.in_port = ruby_system.network.out_port
 
 
-class DirController(MSI_Directory_Controller):
+class DirController(MyMSI_Directory_Controller):
 
     _version = 0
 

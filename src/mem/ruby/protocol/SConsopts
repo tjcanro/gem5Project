@@ -30,6 +30,7 @@ import os
 
 Import('*')
 
+main.Append(ALL_PROTOCOLS=['MyMSI'])
 main.Append(PROTOCOL_DIRS=[Dir('.')])
 
 protocol_base = Dir('.')
